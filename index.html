@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Majestic Games & Toys World - Kenya Board Games Store</title>
+  <meta name="description" content="Kenya's #1 destination for board games, card games, puzzles, and toys. Same-day delivery in Nairobi. 200+ games in stock." />
+  <meta name="keywords" content="board games Kenya, card games Nairobi, puzzles Kenya, toys Nairobi, Majestic Games" />
+  <meta property="og:title" content="Majestic Games & Toys World" />
+  <meta property="og:description" content="200+ board games, card games, puzzles & toys. Same-day delivery across Nairobi." />
+  <meta property="og:image" content="https://majesticgames.co.ke/images/branding/LOGOF2.png" />
+  <meta property="og:url" content="https://majesticgames.co.ke/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_KE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Majestic Games & Toys World" />
+  <meta name="twitter:description" content="200+ board games, card games, puzzles and toys. Same-day delivery across Nairobi." />
+  <meta name="twitter:image" content="https://majesticgames.co.ke/images/branding/LOGOF2.png" />
+  <link rel="canonical" href="https://majesticgames.co.ke/" />
+  <link rel="icon" href="images/branding/LOGOF2.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://d2xsxph8kpxj0f.cloudfront.net" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
+  <link rel="preload" as="image" href="images/branding/LOGOF2-transparent.png" />
+  <script>
+    (function() {
+      try {
+        var params = new URLSearchParams(window.location.search || '');
+        var hash = (window.location.hash || '').replace(/^#/, '');
+        var pages = ['home', 'shop', 'bestsellers', 'new-arrivals', 'gift-picks', 'cart', 'contact', 'blog', 'faqs', 'privacy-policy', 'refund-return-policy', 'terms-conditions'];
+        var hashPage = hash ? hash.split('/')[0] : '';
+        if (hashPage && pages.indexOf(hashPage) === -1 && hashPage !== 'product' && hashPage !== 'category') hashPage = '';
+        var pathParts = (window.location.pathname || '').split('/').filter(Boolean);
+        var lastPathPart = pathParts[pathParts.length - 1] ? decodeURIComponent(pathParts[pathParts.length - 1]) : '';
+        var pathPage = pathParts.indexOf('products') !== -1 ? 'product'
+          : pathParts.indexOf('category') !== -1 ? 'category'
+          : lastPathPart && lastPathPart !== 'index.html' && pages.indexOf(lastPathPart) !== -1 ? lastPathPart
+          : '';
+        var initialPage = params.get('product') ? 'product'
+          : params.get('category') ? 'category'
+          : params.get('page') || hashPage || pathPage || 'home';
+        document.documentElement.setAttribute('data-initial-page', initialPage);
+      } catch (err) {
+        document.documentElement.setAttribute('data-initial-page', 'home');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="header.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="products.css" />
+  <link rel="stylesheet" href="cart.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Majestic Games & Toys World",
+    "description": "Board games, card games, puzzles, toys, party games and family games in Kenya with Nairobi delivery.",
+    "url": "https://majesticgames.co.ke/",
+    "image": "https://majesticgames.co.ke/images/branding/LOGOF2.png",
+    "telephone": "+254710707973",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nairobi",
+      "addressCountry": "KE"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+254710707973",
+      "contactType": "customer support",
+      "areaServed": "KE",
+      "availableLanguage": ["en", "sw"]
+    },
+    "areaServed": ["Nairobi", "Kenya"],
+    "priceRange": "KES",
+    "currenciesAccepted": "KES",
+    "paymentAccepted": ["M-Pesa", "Visa", "Mastercard", "PayPal"],
+    "sameAs": ["https://wa.me/254710707973"]
+  }
+  </script>
+  <script>
+    window.MGW_CDN_BASE = window.MGW_CDN_BASE || 'images/';
+  </script>
+</head>
+<body data-page="home">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<script>
+  (function() {
+    var initialPage = document.documentElement.getAttribute('data-initial-page') || 'home';
+    document.body.setAttribute('data-page', initialPage);
+  })();
+</script>
+
+<!-- ═══════════════════════════════════════════
+     TOAST CONTAINER
+═══════════════════════════════════════════ -->
+<div id="toast-container" class="toast-container"></div>
+
+<!-- ═══════════════════════════════════════════
+     CART OVERLAY + DRAWER
+═══════════════════════════════════════════ -->
+<div id="cart-overlay" class="cart-overlay" onclick="closeCart()"></div> 
+
+<div id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping cart" tabindex="-1">
+  <!-- Cart Header -->
+  <div class="cart-header">
+    <div class="cart-header-left">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      <h2 class="cart-header-title">Your Cart</h2>
+      <span id="cart-count-badge" class="cart-count-badge" style="display:none"></span>
+    </div>
+    <button class="cart-close-btn" onclick="closeCart()" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <!-- Free Delivery Progress -->
+  <div id="free-delivery-bar" class="free-delivery-bar" style="display:none">
+    <p id="free-delivery-text" class="free-delivery-text pending"></p>
+    <div class="free-delivery-progress-bg">
+      <div id="free-delivery-fill" class="free-delivery-progress-fill" style="width:0%"></div>
+    </div>
+  </div>
+
+  <!-- Cart Items -->
+  <div id="cart-items" class="cart-items">
+    <!-- Empty state shown by default -->
+    <div id="cart-empty" class="cart-empty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      <h3 class="cart-empty-title">Your cart is empty</h3>
+      <p class="cart-empty-sub">Add some games to get started!</p>
+      <a href="#" class="btn-coral" onclick="navigate('shop'); closeCart()">Browse Games</a>
+    </div>
+    <div id="cart-items-list"></div>
+  </div>
+
+  <!-- Cart Footer -->
+  <div id="cart-footer" class="cart-footer" style="display:none">
+    <div class="cart-subtotal">
+      <span class="cart-subtotal-label">Subtotal</span>
+      <span id="cart-total-display" class="cart-subtotal-amount">KES 0</span>
+    </div>
+    <p class="cart-delivery-note">Delivery calculated at checkout via WhatsApp</p>
+    <a id="cart-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-wa">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Order via WhatsApp
+    </a>
+    <a href="#" class="cart-view-link" onclick="navigate('cart'); closeCart()">View Full Cart →</a>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     QUICK VIEW MODAL
+═══════════════════════════════════════════ -->
+<div id="quick-view-modal" class="modal-backdrop" onclick="closeQuickView(event)">
+  <div class="modal-content" id="quick-view-content" role="dialog" aria-modal="true" aria-labelledby="qv-title" tabindex="-1">
+      <button class="modal-close-btn" onclick="closeQuickView()" aria-label="Close quick view">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    <div class="modal-body">
+      <div class="quick-view-media">
+        <img id="qv-img" class="quick-view-img" src="" alt="" loading="lazy" />
+      </div>
+      <div class="modal-info">
+        <div class="modal-kicker">Quick View</div>
+        <h2 id="qv-title" class="modal-title"></h2>
+        <div id="qv-badges" class="modal-badges"></div>
+        <div class="modal-stars" aria-hidden="true"></div>
+        <div id="qv-price" class="modal-price"></div>
+        <p id="qv-desc" class="modal-desc"></p>
+        <div id="qv-meta" class="modal-meta"></div>
+        <div class="modal-trust-list" aria-label="Shopping benefits">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v10H3z"/><path d="M14 11h3l3 3v3h-6z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Fast Nairobi delivery</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Secure checkout</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Quality checked</span>
+        </div>
+        <div class="modal-actions">
+          <button id="qv-add-btn" class="btn-coral qv-primary-btn" onclick="quickViewAddToCart()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+            Add to Cart
+          </button>
+          <a id="qv-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-wa qv-whatsapp-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Order
+          </a>
+          <a id="qv-detail-btn" href="#" class="btn-outline qv-detail-btn" onclick="closeQuickView()">View Full Details <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+      TOP BANNER
+  ═══════════════════════════════════════════ -->
+<!-- Product Image Zoom Modal -->
+<div id="image-zoom-modal" class="image-zoom-modal" onclick="closeImageZoom(event)" aria-hidden="true">
+  <div class="image-zoom-shell" role="dialog" aria-modal="true" aria-label="Product image zoom">
+    <div class="image-zoom-toolbar">
+      <span id="image-zoom-title" class="image-zoom-title">Product image</span>
+      <div class="image-zoom-actions">
+        <button type="button" class="image-zoom-btn" onclick="changeImageZoom(-0.25)" aria-label="Zoom out">-</button>
+        <button type="button" class="image-zoom-btn" onclick="resetImageZoom()" aria-label="Reset zoom">100%</button>
+        <button type="button" class="image-zoom-btn" onclick="changeImageZoom(0.25)" aria-label="Zoom in">+</button>
+        <button type="button" class="image-zoom-close" onclick="closeImageZoom()" aria-label="Close image zoom">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="image-zoom-stage">
+      <img id="image-zoom-img" class="image-zoom-img" src="" alt="" onclick="toggleImageZoomLevel()" />
+    </div>
+  </div>
+</div>
+
+<div class="top-banner">
+  <div class="marquee-track">
+    <span>🚚 Same-Day Delivery in Nairobi</span>
+    <span>📦 Free Delivery on orders over KES 8,000</span>
+    <span>🎲 Kenya's #1 Games &amp; Toys Store</span>
+    <span>🌟 200+ Games In Stock</span>
+    <span>🚚 Same-Day Delivery in Nairobi</span>
+    <span>📦 Free Delivery on orders over KES 8,000</span>
+    <span>🎲 Kenya's #1 Games &amp; Toys Store</span>
+    <span>🌟 200+ Games In Stock</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+      HOME PAGE
+  ═══════════════════════════════════════════ -->
+
+
+<!-- Mobile Nav Overlay -->
+<div id="mobile-overlay" class="mobile-overlay" onclick="closeMobileNav()"></div>
+
+<div id="site-header-anchor"></div>
+
+<!-- Mobile Nav Drawer -->
+<div id="mobile-nav" class="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu" tabindex="-1">
+  <div class="mobile-nav-header">
+    <div class="mobile-nav-logo">
+      <img src="images/branding/LOGOF2-transparent.png" alt="MGW" loading="eager" />
+      <span>Majestic Games</span>
+    </div>
+    <button class="mobile-nav-close" onclick="closeMobileNav(true)" aria-label="Close navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+    <div class="mobile-nav-body">
+      <a href="#" class="mobile-nav-link" onclick="navigate('home'); closeMobileNav()">Home</a>
+      <a href="#" class="mobile-nav-link" onclick="navigate('bestsellers'); closeMobileNav()">Bestsellers</a>
+      <a href="#" class="mobile-nav-link" onclick="navigate('new-arrivals'); closeMobileNav()">New Arrivals</a>
+      <a href="#" class="mobile-nav-link" onclick="navigate('gift-picks'); closeMobileNav()">Gift Picks</a>
+      <div class="mobile-nav-section-title">Shop By Category</div>
+      <div id="mobile-nav-cats"></div>
+      <a href="#" class="mobile-nav-link" onclick="navigate('contact'); closeMobileNav()">Contact</a>
+    </div>
+  <div class="mobile-nav-footer">
+    <a href="https://wa.me/254710707973" target="_blank" rel="noopener noreferrer" class="btn-wa">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Chat on WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     MAIN CONTENT — SPA PAGES
+═══════════════════════════════════════════ -->
+<main id="main-content">
+
+  <!-- ══════════════════════════════════
+       HOME PAGE
+  ══════════════════════════════════ -->
+  <div id="page-home" class="page active">
+
+<!-- Hero Section -->
+    <section class="hero-section" id="hero-section">
+      <!-- Site Header -->
+      <header class="site-header navbar" id="site-header">
+        <div class="header-inner navbar-container">
+          <a href="#" class="logo-link logo" onclick="navigate('home')">
+            <img src="images/branding/LOGOF2-transparent.png" alt="Majestic Games & Toys World" class="logo-img" loading="eager" fetchpriority="high" decoding="sync" width="270" height="76" />
+          </a>
+
+          <nav class="desktop-nav nav-menu" id="navMenu">
+            <a href="#" class="nav-link" data-page="home" onclick="navigate('home')">Home</a>
+            <a href="#" class="nav-link" data-page="bestsellers" onclick="navigate('bestsellers')">Bestsellers</a>
+            <a href="#" class="nav-link" data-page="new-arrivals" onclick="navigate('new-arrivals')">New Arrivals</a>
+            <a href="#" class="nav-link" data-page="gift-picks" onclick="navigate('gift-picks')">Gift Picks</a>
+
+            <div class="shop-dropdown nav-item" id="shop-dropdown">
+              <button class="shop-dropdown-btn" id="shop-dropdown-btn" onclick="toggleShopDropdown()" aria-haspopup="menu" aria-expanded="false" aria-controls="shop-dropdown-menu">
+                Shop
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="shop-dropdown-menu" id="shop-dropdown-menu" role="menu" aria-label="Smart Shop Discovery Menu">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <a href="#" class="nav-link" data-page="contact" onclick="navigate('contact')">Contact</a>
+          </nav>
+
+          <div class="header-actions nav-icons">
+            <div class="search-box" id="search-container">
+              <input type="text" id="search-input" placeholder="Search..." autocomplete="off" />
+              <button type="button" onclick="toggleSearch()" aria-label="Search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+              <div class="search-panel" id="search-panel">
+                <div class="search-panel-inner">
+                  <div class="search-bar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="text" id="search-panel-input" placeholder="Search games, toys..." autocomplete="off" />
+                    <button class="search-clear-btn" id="search-clear-btn" onclick="clearSearch()" style="display:none">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                  </div>
+                </div>
+                <div id="search-results-panel"></div>
+              </div>
+            </div>
+
+            <button class="icon-btn account-btn" onclick="navigate('contact')" aria-label="Contact Majestic Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+            </button>
+
+            <button class="icon-btn cart-btn" onclick="openCart()" aria-label="Cart">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              <span id="header-cart-badge" class="cart-badge"></span>
+            </button>
+
+            <button class="hamburger-btn" id="hamburger-btn" onclick="toggleMobileNav()" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+              <svg id="hamburger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+              <svg id="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+        </div>
+  </header>
+      <!-- Slides populated by JS -->
+      <div class="hero-content">
+        <div class="container">
+          <div class="hero-stage">
+            <div class="hero-text">
+              <div id="hero-badge" class="hero-badge"></div>
+              <h1 class="hero-title" id="hero-title">
+                <span id="hero-title-main"></span>
+                <br/>
+                <span id="hero-subtitle" class="hero-subtitle"></span>
+              </h1>
+              <p id="hero-desc" class="hero-desc"></p>
+              <div class="hero-ctas" id="hero-ctas"></div>
+            </div>
+    <!-- Featured hero showcase removed to remove hero product images -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Dots -->
+      <div class="hero-dots" id="hero-dots"></div>
+
+      <!-- Arrows -->
+      <button class="hero-arrow hero-arrow-prev" onclick="heroSlide(-1)" aria-label="Previous slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="hero-arrow hero-arrow-next" onclick="heroSlide(1)" aria-label="Next slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon" style="background:#e8521a">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">Same-Day Delivery</div>
+              <div class="trust-sub">Nairobi wide</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" style="background:#2ebfb0">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">Authentic Products</div>
+              <div class="trust-sub">100% genuine</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" style="background:#25D366">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">WhatsApp Support</div>
+              <div class="trust-sub">Quick responses</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" style="background:#d4a843">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">Gift Wrapping</div>
+              <div class="trust-sub">On request</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop by Category</h2>
+          <div class="section-accent-line"></div>
+          <a href="#" class="section-view-all" onclick="navigate('shop')">
+            View All
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="categories-grid" id="home-categories-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="section-py" style="background:linear-gradient(135deg,#0f172a 0%,#1e293b 50%,#0f172a 100%);position:relative;overflow:hidden;padding:60px 0">
+      <div style="position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(212,168,67,0.15) 0%,transparent 50%),radial-gradient(circle at 80% 70%,rgba(212,168,67,0.1) 0%,transparent 40%)"></div>
+      <div class="container" style="position:relative">
+        <div class="section-header" style="color:white">
+          <svg class="section-header-icon" viewBox="0 0 24 24" fill="none" stroke="#d4a843" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <h2 style="color:white">Bestsellers</h2>
+          <div class="section-accent-line"></div>
+          <a href="#" class="section-view-all" onclick="navigate('bestsellers')">
+            See All
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="product-grid" data-prerendered="true" id="home-bestsellers-grid">
+<a href="/products/azul/" class="product-card" onclick="event.preventDefault();navigate('product','bg001')"><div class="product-img-wrap"><img class="product-img" src="images/azul-board-game-nairobi.webp" alt="Azul Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg001')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Azul Board Game</h3><p class="product-card-desc">Draft gorgeous tiles, build clean patterns and turn a simple table into a clever mosaic battle.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 2,499</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg001',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/17-dart-board/" class="product-card" onclick="event.preventDefault();navigate('product','bg002')"><div class="product-img-wrap"><img class="product-img" src="images/17-dart-board-nairobi.webp" alt="17&quot; Dart Board" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg002')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">17&quot; Dart Board</h3><p class="product-card-desc">A wall-ready aiming game for friendly score chases, office corners and casual home competitions.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,499</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg002',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/chess-mat-large/" class="product-card" onclick="event.preventDefault();navigate('product','bg015')"><div class="product-img-wrap"><img class="product-img" src="images/chess-mat-large-nairobi.webp" alt="Chess Mat Large" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg015')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Chess Mat Large</h3><p class="product-card-desc">Chess Mat Large gives strategy lovers a focused match of planning, pressure and smart moves.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 2,599</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg015',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/jenga-tower-game/" class="product-card" onclick="event.preventDefault();navigate('product','bg027')"><div class="product-img-wrap"><img class="product-img" src="images/jenga-tower-game-nairobi.webp" alt="Jenga Tower Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg027')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Jenga Tower Game</h3><p class="product-card-desc">Pull, place and hold your breath as the tower gets less forgiving every turn.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,499</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg027',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/monopoly-classic/" class="product-card" onclick="event.preventDefault();navigate('product','bg038')"><div class="product-img-wrap"><img class="product-img" src="images/monopoly-classic-board-game-nairobi.webp" alt="Monopoly Classic Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg038')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Monopoly Classic Board Game</h3><p class="product-card-desc">Buy, trade and charge rent in the property game that turns families into negotiators.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,499</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg038',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/scrabble-junior/" class="product-card" onclick="event.preventDefault();navigate('product','bg051')"><div class="product-img-wrap"><img class="product-img" src="images/scrabble-junior-board-game-nairobi.webp" alt="Scrabble Junior Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg051')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Scrabble Junior Board Game</h3><p class="product-card-desc">A word-building starter game that helps younger players grow spelling confidence.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,599</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg051',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/scrabble-large/" class="product-card" onclick="event.preventDefault();navigate('product','bg052')"><div class="product-img-wrap"><img class="product-img" src="images/scrabble-large-board-game-nairobi.webp" alt="Scrabble Large Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg052')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Scrabble Large Board Game</h3><p class="product-card-desc">A bigger Scrabble set for serious word battles and easy-to-read family play.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,999</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg052',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/triangular-chess/" class="product-card" onclick="event.preventDefault();navigate('product','bg066')"><div class="product-img-wrap"><img class="product-img" src="images/triangular-chess-board-game-nairobi.webp" alt="Triangular Chess Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg066')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Triangular Chess Board Game</h3><p class="product-card-desc">Triangular Chess gives strategy lovers a focused match of planning, pressure and smart moves.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,999</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg066',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/coup/" class="product-card" onclick="event.preventDefault();navigate('product','cg004')"><div class="product-img-wrap"><img class="product-img" src="images/coup-card-game-nairobi.webp" alt="Coup Card Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('cg004')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Card Games</div></div><div class="product-info"><h3 class="product-name">Coup Card Game</h3><p class="product-card-desc">Bluff, accuse and survive in a fast card game where confidence is a weapon.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 899</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('cg004',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/poker-plastic-card/" class="product-card" onclick="event.preventDefault();navigate('product','cg008')"><div class="product-img-wrap"><img class="product-img" src="images/poker-plastic-card-nairobi.webp" alt="Poker Plastic Card" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-bestseller">Bestseller</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('cg008')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Card Games</div></div><div class="product-info"><h3 class="product-name">Poker Plastic Card</h3><p class="product-card-desc">Poker Plastic has its own table personality, making it a distinct pick for the right group or occasion.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 599</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('cg008',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Finder -->
+    <section class="game-finder-section" id="game-finder">
+      <div class="container">
+        <div class="text-center">
+          <div class="finder-badge">Smart Recommendation</div>
+          <h2 class="finder-title">Majestic Game Finder Wizard</h2>
+          <p class="finder-subtitle">Answer a few quick questions and we will match you with safe, relevant games from the Majestic catalogue.</p>
+        </div>
+        <div id="finder-container">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section-py" id="home-new-arrivals-section">
+      <div class="container">
+        <div class="section-header">
+          <svg class="section-header-icon" viewBox="0 0 24 24" fill="none" stroke="#2ebfb0" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <h2>New Arrivals</h2>
+          <div class="section-accent-line" style="background:#2ebfb0"></div>
+          <a href="#" class="section-view-all" style="color:#2ebfb0" onclick="navigate('new-arrivals')">
+            See All
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="product-grid" data-prerendered="true" id="home-new-arrivals-grid">
+<a href="/products/5-seconds/" class="product-card" onclick="event.preventDefault();navigate('product','bg007')"><div class="product-img-wrap"><img class="product-img" src="images/5-seconds-board-game-nairobi.webp" alt="5 Seconds Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg007')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">5 Seconds Board Game</h3><p class="product-card-desc">Name three things before the timer beats you, then enjoy the pressure-fueled answers.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,499</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg007',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/big-boogle/" class="product-card" onclick="event.preventDefault();navigate('product','bg010')"><div class="product-img-wrap"><img class="product-img" src="images/big-boogle-board-game-nairobi.webp" alt="big boogle" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg010')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">big boogle</h3><p class="product-card-desc">Shake the letter grid, spot words under pressure and see who has the sharpest vocabulary.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,799</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg010',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/chess-mat-small/" class="product-card" onclick="event.preventDefault();navigate('product','bg017')"><div class="product-img-wrap"><img class="product-img" src="images/chess-mat-small-nairobi.webp" alt="Chess Mat Small" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg017')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Chess Mat Small</h3><p class="product-card-desc">Chess Mat Small gives strategy lovers a focused match of planning, pressure and smart moves.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,799</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg017',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/dixit-odyssey/" class="product-card" onclick="event.preventDefault();navigate('product','bg023')"><div class="product-img-wrap"><img class="product-img" src="images/dixit-odyssey-board-game-nairobi.webp" alt="Dixit Odyssey Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg023')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Dixit Odyssey Board Game</h3><p class="product-card-desc">A bigger Dixit experience for imaginative groups who love clever clues and strange art.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,999</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg023',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/magnetic-chess-large/" class="product-card" onclick="event.preventDefault();navigate('product','bg032')"><div class="product-img-wrap"><img class="product-img" src="images/magnetic-chess-large-board-game-nairobi.webp" alt="Magnetic Chess Large Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg032')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Magnetic Chess Large Board Game</h3><p class="product-card-desc">Magnetic Chess Large gives strategy lovers a focused match of planning, pressure and smart moves.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,599</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg032',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/monopoly-original-board-game/" class="product-card" onclick="event.preventDefault();navigate('product','bg043')"><div class="product-img-wrap"><img class="product-img" src="images/monopoly-original-board-game-nairobi.webp" alt="Monopoly Original Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg043')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Monopoly Original Board Game</h3><p class="product-card-desc">Monopoly Original keeps the property-trading drama moving with deals, rent and family rivalry.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 3,999</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg043',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/quiddler/" class="product-card" onclick="event.preventDefault();navigate('product','bg046')"><div class="product-img-wrap"><img class="product-img" src="images/quiddler-kids-game-nairobi.webp" alt="Quiddler Kids Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg046')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Quiddler Kids Game</h3><p class="product-card-desc">Quiddler gives younger players simple rules, bright fun and plenty of replay.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 699</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg046',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/sequence-stacks/" class="product-card" onclick="event.preventDefault();navigate('product','bg057')"><div class="product-img-wrap"><img class="product-img" src="images/sequence-stacks-board-game-nairobi.webp" alt="Sequence Stacks Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg057')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Sequence Stacks Board Game</h3><p class="product-card-desc">A layered Sequence challenge for players who like cards, stacks and timing.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 999</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg057',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/taboo-adult-board-game/" class="product-card" onclick="event.preventDefault();navigate('product','bg061')"><div class="product-img-wrap"><img class="product-img" src="images/taboo-adult-board-game-nairobi.webp" alt="Taboo Adult Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg061')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Taboo Adult Board Game</h3><p class="product-card-desc">Taboo Adult has its own table personality, making it a distinct pick for the right group or occasion.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 2,299</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg061',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/uno-flip/" class="product-card" onclick="event.preventDefault();navigate('product','cg014')"><div class="product-img-wrap"><img class="product-img" src="images/uno-flip-card-game-nairobi.webp" alt="Uno Flip Card Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-new">New Arrival</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('cg014')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Card Games</div></div><div class="product-info"><h3 class="product-name">Uno Flip Card Game</h3><p class="product-card-desc">Flip the deck to the darker side and watch the whole game change instantly.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 599</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('cg014',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Banners -->
+    <section class="featured-banners-section">
+      <div class="container">
+        <div class="featured-banners-grid">
+          <a href="#" class="featured-banner" onclick="navigate('category', 'couples-games')">
+            <div class="featured-banner-bg" style="background-image:url('https://d2xsxph8kpxj0f.cloudfront.net/310519663495747727/mBWQv5E7p4ebEeqt9oTsVq/couples-banner_f349b21f.jpg')"></div>
+            <div class="featured-banner-overlay" style="background:linear-gradient(135deg, rgba(180,30,30,0.85) 0%, transparent 70%)"></div>
+            <div class="featured-banner-content">
+              <h3 class="featured-banner-title">Couples Games</h3>
+              <p class="featured-banner-sub">Deepen your connection</p>
+              <span class="featured-banner-cta">Shop Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+          </a>
+          <a href="#" class="featured-banner" onclick="navigate('category', 'board-games')">
+            <div class="featured-banner-bg" style="background-image:url('https://d2xsxph8kpxj0f.cloudfront.net/310519663495747727/mBWQv5E7p4ebEeqt9oTsVq/hero-banner_27c43339.jpg')"></div>
+            <div class="featured-banner-overlay" style="background:linear-gradient(135deg, rgba(30,50,180,0.85) 0%, transparent 70%)"></div>
+            <div class="featured-banner-content">
+              <h3 class="featured-banner-title">Family Board Games</h3>
+              <p class="featured-banner-sub">Fun for all ages</p>
+              <span class="featured-banner-cta">Shop Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+          </a>
+          <a href="#" class="featured-banner" onclick="navigate('category', 'kids-games')">
+            <div class="featured-banner-bg" style="background-image:url('https://d2xsxph8kpxj0f.cloudfront.net/310519663495747727/mBWQv5E7p4ebEeqt9oTsVq/kids-banner_6b590a34.jpg')"></div>
+            <div class="featured-banner-overlay" style="background:linear-gradient(135deg, rgba(30,150,80,0.85) 0%, transparent 70%)"></div>
+            <div class="featured-banner-content">
+              <h3 class="featured-banner-title">Kids Games</h3>
+              <p class="featured-banner-sub">Learn through play</p>
+              <span class="featured-banner-cta">Shop Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gift Picks -->
+    <section class="section-py">
+      <div class="container">
+        <div class="section-header">
+          <svg class="section-header-icon" viewBox="0 0 24 24" fill="none" stroke="#d4a843" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
+          <h2>Gift Picks</h2>
+          <div class="section-accent-line" style="background:#d4a843"></div>
+          <a href="#" class="section-view-all" onclick="navigate('gift-picks')">
+            See All
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="product-grid" data-prerendered="true" id="home-gift-picks-grid">
+<a href="/products/articulate/" class="product-card" onclick="event.preventDefault();navigate('product','bg008')"><div class="product-img-wrap"><img class="product-img" src="images/articulate-board-game-nairobi.webp" alt="Articulate Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg008')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Articulate Board Game</h3><p class="product-card-desc">A fast talking-and-guessing team game where good clues beat quiet confidence.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 3,699</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg008',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/bingo-large/" class="product-card" onclick="event.preventDefault();navigate('product','bg011')"><div class="product-img-wrap"><img class="product-img" src="images/bingo-large-board-game-nairobi.webp" alt="Bingo Large Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg011')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Bingo Large Board Game</h3><p class="product-card-desc">Bingo Large brings classic number-calling excitement to family tables and easy group play.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,899</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg011',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/cluedo-downton-abbey/" class="product-card" onclick="event.preventDefault();navigate('product','bg018')"><div class="product-img-wrap"><img class="product-img" src="images/cluedo-downton-abbey-board-game-nairobi.webp" alt="Cluedo Downton Abbey Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg018')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Cluedo Downton Abbey Board Game</h3><p class="product-card-desc">Solve a Downton Abbey mystery with suspicion, deduction and a properly dramatic reveal.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 2,399</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg018',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/dominoes/" class="product-card" onclick="event.preventDefault();navigate('product','bg024')"><div class="product-img-wrap"><img class="product-img" src="images/dominoes-board-game-nairobi.webp" alt="Dominoes Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg024')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Dominoes Board Game</h3><p class="product-card-desc">Line up tiles, read the table and enjoy a timeless game that travels well.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,199</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg024',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/magnetic-chess-small/" class="product-card" onclick="event.preventDefault();navigate('product','bg033')"><div class="product-img-wrap"><img class="product-img" src="images/magnetic-chess-small-board-game-nairobi.webp" alt="Magnetic Chess Small Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg033')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Magnetic Chess Small Board Game</h3><p class="product-card-desc">Magnetic Chess Small gives strategy lovers a focused match of planning, pressure and smart moves.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,199</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg033',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/monopoly-ultimate-banking/" class="product-card" onclick="event.preventDefault();navigate('product','bg044')"><div class="product-img-wrap"><img class="product-img" src="images/monopoly-ultimate-banking-board-game-nairobi.webp" alt="Monopoly Ultimate Banking Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg044')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Monopoly Ultimate Banking Board Game</h3><p class="product-card-desc">A faster cashless Monopoly with electronic banking and modern property pressure.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 4,999</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg044',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/qwirkle/" class="product-card" onclick="event.preventDefault();navigate('product','bg047')"><div class="product-img-wrap"><img class="product-img" src="images/qwirkle-board-game-nairobi.webp" alt="Qwirkle Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg047')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Qwirkle Board Game</h3><p class="product-card-desc">Match colors and shapes in a clean strategy game that is simple to learn and sneaky to master.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,799</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg047',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/taboo/" class="product-card" onclick="event.preventDefault();navigate('product','bg062')"><div class="product-img-wrap"><img class="product-img" src="images/taboo-board-game-nairobi.webp" alt="Taboo Board Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('bg062')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Board Games</div></div><div class="product-info"><h3 class="product-name">Taboo Board Game</h3><p class="product-card-desc">Describe the word without saying the forbidden clues and watch teams panic beautifully.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 1,499</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('bg062',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/our-moments-generations/" class="product-card" onclick="event.preventDefault();navigate('product','fg009')"><div class="product-img-wrap"><img class="product-img" src="images/our-moments-generations-card-game-nairobi.webp" alt="Our Moments Generations Card Game" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('fg009')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Family Games</div></div><div class="product-info"><h3 class="product-name">Our Moments Generations Card Game</h3><p class="product-card-desc">Our Moments Generations opens up thoughtful prompts for couples, friends or family conversations.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 599</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('fg009',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+<a href="/products/lol-surprise/" class="product-card" onclick="event.preventDefault();navigate('product','kg009')"><div class="product-img-wrap"><img class="product-img" src="images/lol-surprise-kids-game-nairobi.webp" alt="LOL surprise" loading="lazy" /><div class="product-img-gradient"></div><div class="product-badges"><span class="badge-gift">Gift Pick</span></div><div class="product-quick-view"><button class="quick-view-btn" onclick="event.preventDefault();event.stopPropagation();openQuickView('kg009')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Quick View</button></div><div class="product-cat-label">Kids Games</div></div><div class="product-info"><h3 class="product-name">LOL surprise</h3><p class="product-card-desc">LOL surprise gives younger players simple rules, bright fun and plenty of replay.</p><div class="product-availability product-avail-in">In Stock</div><div class="product-popularity">Customer favorite</div><div class="product-footer"><span class="product-price">KES 999</span><button class="add-to-cart-btn" onclick="event.preventDefault();event.stopPropagation();handleAddToCart('kg009',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Add</button></div></div></a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-home -->
+
+
+  <!-- ══════════════════════════════════
+       SHOP PAGE
+  ══════════════════════════════════ -->
+  <div id="page-shop" class="page">
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="#" onclick="navigate('home')">Home</a>
+          <span>›</span>
+          <span>All Products</span>
+        </div>
+        <h1 class="page-header-title">All Products</h1>
+        <p class="page-header-sub">Browse our full collection of 200+ games, puzzles &amp; toys</p>
+      </div>
+    </div>
+    <div class="shop-section">
+      <div class="container">
+        <div class="shop-filters">
+          <div class="shop-search-row">
+            <div class="shop-search-wrap">
+              <div class="search-bar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;color:#9ca3af"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="shop-search-input" placeholder="Search games, toys..." autocomplete="off" />
+              </div>
+            </div>
+            <span id="shop-result-count" class="shop-result-count"></span>
+            <select id="shop-sort-select" class="sort-select" onchange="renderShop()">
+              <option value="default">Sort: Default</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+          <div class="filter-chips" id="shop-filter-chips">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+        <div id="shop-products-grid" class="product-grid">
+          <!-- Populated by JS -->
+        </div>
+        <div id="shop-empty-state" class="empty-state" style="display:none">
+          <div class="empty-state-icon">🔍</div>
+          <h3 class="empty-state-title">No products found</h3>
+          <p class="empty-state-sub">Try a different search or category</p>
+          <button class="btn-coral" onclick="clearShopFilters()">Clear Filters</button>
+        </div>
+      </div>
+    </div>
+  </div><!-- /page-shop -->
+
+
+  <!-- ══════════════════════════════════
+       BESTSELLERS PAGE
+  ══════════════════════════════════ -->
+<div id="page-bestsellers" class="page">
+    <div class="page-header collection-hero collection-hero-bestsellers">
+      <div class="container" style="position:relative">
+        <div class="collection-hero-layout">
+          <div class="collection-hero-copy">
+        <div class="breadcrumb">
+          <a href="#" onclick="navigate('home')">Home</a>
+          <span>›</span>
+          <span>Bestsellers</span>
+        </div>
+        <span class="hero-kicker">Customer favourites, proven at real tables</span>
+        <h1 class="page-header-title">Bestselling games everyone keeps coming back for</h1>
+        <p class="page-header-sub">Start with the games Nairobi shoppers already trust for family weekends, parties, date nights, gifts, and screen-free play. These are reliable picks with strong replay value and easy recommendations.</p>
+        <div class="hero-actions">
+          <a href="#bestsellers-grid" class="hero-primary-action">Shop bestsellers</a>
+          <a href="#" class="hero-secondary-action" onclick="navigate('gift-picks')">Find a gift</a>
+        </div>
+        <div class="hero-points">
+          <span>Fast-moving favourites</span>
+          <span>Same-day Nairobi delivery</span>
+          <span>Great for all ages</span>
+        </div>
+          </div>
+          <div class="collection-hero-showcase" aria-hidden="true">
+            <div class="hero-product-card hero-product-card-main">
+              <span>Bestseller</span>
+              <img src="images/azul-board-game-nairobi.webp" alt="" loading="lazy" />
+            </div>
+            <div class="hero-product-card hero-product-card-small hero-card-dart">
+              <img src="images/17-dart-board-nairobi.webp" alt="" loading="lazy" />
+            </div>
+            <div class="hero-product-card hero-product-card-small hero-card-jenga">
+              <img src="images/jenga-tower-game-nairobi.webp" alt="" loading="lazy" />
+            </div>
+            <div class="hero-stat-tile">
+              <strong>200+</strong>
+              <span>games, toys and puzzles in stock</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-py">
+      <div class="container">
+        <div class="product-grid" id="bestsellers-grid"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       NEW ARRIVALS PAGE
+  ══════════════════════════════════ -->
+  <div id="page-new-arrivals" class="page">
+    <div class="page-header collection-hero collection-hero-new">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="#" onclick="navigate('home')">Home</a>
+          <span>›</span>
+          <span>New Arrivals</span>
+        </div>
+        <span class="hero-kicker">Fresh stock and new discoveries</span>
+        <h1 class="page-header-title">New Arrivals</h1>
+        <p class="page-header-sub">Browse the newest games, toys, puzzles, and playful gifts added to Majestic Games. This section is built for shoppers who want fresh options before they become everyone else's favorite.</p>
+        <div class="hero-points">
+          <span>Recently added</span>
+          <span>Fresh gift ideas</span>
+          <span>New table energy</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-py">
+      <div class="container">
+        <div class="product-grid" id="new-arrivals-grid"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       GIFT PICKS PAGE
+  ══════════════════════════════════ -->
+  <div id="page-gift-picks" class="page">
+    <div class="page-header collection-hero collection-hero-gifts">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="#" onclick="navigate('home')">Home</a>
+          <span>›</span>
+          <span>Gift Picks</span>
+        </div>
+        <span class="hero-kicker">Thoughtful picks for every occasion</span>
+        <h1 class="page-header-title">Gift Picks</h1>
+        <p class="page-header-sub">Find presents that feel personal without making shopping complicated. These picks are chosen for birthdays, office surprises, family visits, date nights, holidays, and last-minute thoughtful gestures.</p>
+        <div class="hero-points">
+          <span>Easy to wrap</span>
+          <span>Memorable to play</span>
+          <span>Good across ages</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-py">
+      <div class="container">
+        <div class="product-grid" id="gift-picks-grid"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       CATEGORY PAGE
+  ══════════════════════════════════ -->
+<div id="page-category" class="page">
+<!-- Category Header -->
+<section id="category-hero-section" class="hero-section">
+    <img id="category-hero-bg" class="category-hero-bg" src="images/background images/Board games.png" alt="" aria-hidden="true" loading="eager" fetchpriority="high" />
+      <!-- Category Content -->
+    <div class="hero-content">
+      <div class="container">
+        <div class="hero-stage">
+          <div class="hero-text">
+            <div class="page-header" id="category-page-header">
+              <div class="container">
+                <div class="breadcrumb">
+                  <a href="#" onclick="navigate('home')">Home</a>
+                  <span>›</span>
+                  <a href="#" onclick="navigate('shop')">Shop</a>
+                  <span>›</span>
+                  <span id="category-breadcrumb-name"></span>
+                </div>
+                <h1 class="page-header-title" id="category-page-title"></h1>
+                <p class="page-header-sub" id="category-page-sub"></p>
+              </div>
+            </div>
+          </div>
+          <aside class="category-hero-copy" aria-label="Category description">
+            <p id="category-hero-copy"></p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="section-py">
+    <div class="container">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap">
+          <select id="category-sort-select" class="sort-select" onchange="renderCategory()">
+            <option value="default">Sort: Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+          <span id="category-count" style="font-size:0.875rem;color:#6b7280"></span>
+        </div>
+        <div id="category-adult-warning" style="display:none;background:#fff3cd;border:1px solid #ffc107;border-radius:12px;padding:12px 16px;margin-bottom:20px;font-size:0.875rem;color:#856404">
+          ⚠️ This category contains adult content (18+). Please ensure you are of legal age.
+        </div>
+        <div class="product-grid" id="category-products-grid"></div>
+        <div id="category-empty" class="empty-state" style="display:none">
+          <div class="empty-state-icon">🎲</div>
+          <h3 class="empty-state-title">No products found</h3>
+          <p class="empty-state-sub">Check back soon for new arrivals!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       PRODUCT DETAIL PAGE
+  ══════════════════════════════════ -->
+  <div id="page-product" class="page">
+    <div class="product-page-section">
+      <div class="container">
+        <div class="breadcrumb" id="product-breadcrumb" style="margin-bottom:20px">
+          <a href="#" onclick="navigate('home')">Home</a>
+          <span>›</span>
+          <a href="#" id="product-cat-breadcrumb-link">Shop</a>
+          <span>›</span>
+          <span id="product-breadcrumb-name"></span>
+        </div>
+        <div class="product-page-grid" id="product-page-content">
+          <!-- Populated by JS -->
+        </div>
+        <!-- Related Products -->
+        <div id="related-products-section" style="margin-top:48px">
+          <div class="section-header">
+            <h2>You May Also Like</h2>
+            <div class="section-accent-line"></div>
+          </div>
+          <div class="product-grid" id="related-products-grid"></div>
+        </div>
+        <!-- Customers Also Bought -->
+        <div id="also-bought-section" style="margin-top:48px">
+          <div class="section-header">
+            <h2>Customers Also Bought</h2>
+            <div class="section-accent-line"></div>
+          </div>
+          <div class="horizontal-scroll-container" id="also-bought-scroll">
+            <div class="product-grid" id="also-bought-grid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       CART PAGE
+  ══════════════════════════════════ -->
+  <div id="page-cart" class="page">
+    <div class="page-header">
+      <div class="container">
+        <h1 class="page-header-title">🛒 Your Cart</h1>
+      </div>
+    </div>
+    <div class="section-py">
+      <div class="container">
+        <div id="cart-page-content">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       BLOG PAGE
+   ══════════════════════════════════ -->
+  <div id="page-blog" class="page">
+    <div class="page-header">
+      <div class="container">
+        <h1 class="page-header-title">📝 Blog</h1>
+        <p class="page-header-sub">Tips, guides and game night inspiration</p>
+      </div>
+    </div>
+    <div class="blog-section">
+      <div class="container">
+        <div class="blog-grid" id="blog-grid">
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="images/3-in-1-chess-snakes-ludo-board-game-nairobi.webp" alt="Family Game Night" loading="lazy" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-date">December 15, 2024</span>
+              <h2 class="blog-title">The Ultimate Family Game Night Guide</h2>
+              <p class="blog-excerpt">Planning the perfect family game night? Here's everything you need to know about choosing the right games, setting the mood, and making memories that last a lifetime.</p>
+              <p>Family game nights are more than just entertainment — they're opportunities to disconnect from screens and connect with loved ones. Whether you have toddlers, teens, or grandparents in the mix, the right game can bring everyone together.</p>
+              <h3>Choosing the Right Games</h3>
+              <p>The key to a successful family game night is selecting games that work for all ages and skill levels. Here are our top picks:</p>
+              <ul>
+                <li><strong>For families with young kids (ages 3-6):</strong> Memory games, matching games, and simple cooperative games like Hungry Hippos or Pop Up Pirate</li>
+                <li><strong>For mixed ages (ages 6-12):</strong> Classic board games like Snakes & Ladders, Ludo, Uno, and Junior versions of popular games</li>
+                <li><strong>For teens and adults:</strong> Strategy games like Scrabble, Monopoly, Chess, and card games like Poker or Bridge</li>
+              </ul>
+              <h3>Setting the Mood</h3>
+              <p>Create the perfect atmosphere for your game night:</p>
+              <ul>
+                <li>Clear the table of distractions</li>
+                <li>Prepare snacks (popcorn, chips, and drinks)</li>
+                <li>Set up comfortable seating with good lighting</li>
+                <li>Put away phones for dedicated family time</li>
+              </ul>
+              <h3>Making It Special</h3>
+              <p>Elevate your game nights with these tips:</p>
+              <ul>
+                <li>Create a "game night champion" trophy that rotates weekly</li>
+                <li>Photograph your sessions to create lasting memories</li>
+                <li>Let the winner choose next week's game</li>
+                <li>Include treats or small prizes for participation</li>
+              </ul>
+              <p>At Majestic Games & Toys World, we believe every family deserves quality time together. Visit us in Nairobi or browse our collection online to find the perfect games for your next family game night!</p>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="images/5-seconds-board-game-nairobi.webp" alt="Board Games for Parties" loading="lazy" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-date">December 10, 2024</span>
+              <h2 class="blog-title">5 Best Party Games for Adults</h2>
+              <p class="blog-excerpt">Looking to spice up your adult gatherings? These party games are guaranteed to bring the laughs and create unforgettable nights.</p>
+              <p>Adult parties need the right games to keep guests entertained and breaking the ice. Here are our top recommendations for unforgettable adult game nights:</p>
+              <h3>1. 5 Seconds</h3>
+              <p>The ultimate test of quick thinking! Players must name 3 things in a category in just 5 seconds. Hilarious and intense, this game is perfect for 3-6 players.</p>
+              <h3>2. Time's Up!</h3>
+              <p>A team-based guessing game where you have 45 seconds to get your team to guess as many words as possible. Great for larger groups and guaranteed laughter.</p>
+              <h3>3. Cards Against Humanity</h3>
+              <p>The cheeky party game that's taken the world by storm. Perfect for mature groups looking for comedic fun.</p>
+              <h3>4. Drinking Games</h3>
+              <p>Classics like Kings, Never Have I Ever, and custom drinking games add anextra element of fun for adult gatherings.</p>
+              <h3>5. Charades</h3>
+              <p>A timeless classic that never gets old. Act out movies, songs, and phrases while your team guesses.</p>
+              <h3>Tips for Hosting</h3>
+              <ul>
+                <li>Have the rules printed out before guests arrive</li>
+                <li>Keep drinks within reach but away from game pieces</li>
+                <li>Set up teams in advance to avoid awkward team selections</li>
+                <li>Have backup games ready for when one finishes</li>
+              </ul>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="images/3-in-1-chess-checkers-snakes-board-game-nairobi.webp" alt="educational games for kids" loading="lazy" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-date">December 5, 2024</span>
+              <h2 class="blog-title">Educational Games That Make Learning Fun</h2>
+              <p class="blog-excerpt">Who says learning can't be fun? These games help kids develop critical thinking, math skills, and more — all while having a blast!</p>
+              <p>As parents, we always look for ways to help our children learn and grow. The good news? Play is one of the most effective learning tools! Here's how educational games benefit kids:</p>
+              <h3>Benefits of Educational Games</h3>
+              <ul>
+                <li><strong>Cognitive Development:</strong> Strategy games enhance problem-solving and critical thinking</li>
+                <li><strong>Math Skills:</strong> Counting, addition, and probability in games like Monopoly and poker</li>
+                <li><strong>Language Development:</strong> Word games expand vocabulary and improve spelling</li>
+                <li><strong>Social Skills:</strong> Taking turns, winning gracefully, and handling defeat</li>
+                <li><strong>Fine Motor Skills:</strong> Handling game pieces improves dexterity</li>
+              </ul>
+              <h3>Top Educational Games by Age</h3>
+              <h4>Ages 3-5:</h4>
+              <ul>
+                <li>Memory games — improves recall and concentration</li>
+                <li>Shape sorters — teaches shapes and spatial awareness</li>
+                <li>Simple puzzles — problem-solving basics</li>
+              </ul>
+              <h4>Ages 6-10:</h4>
+              <ul>
+                <li>Scrabble Junior — spelling and word formation</li>
+                <li>Chess — strategic thinking and planning</li>
+                <li>Math games — arithmetic practice</li>
+              </ul>
+              <h4>Ages 10+:</h4>
+              <ul>
+                <li>Classic Scrabble — advanced vocabulary</li>
+                <li>Risk — complex strategy and geography</li>
+                <li>Bridge — advanced math and partnership skills</li>
+              </ul>
+              <p>The best part? These games feel like play, not homework! Start building your educational game collection today.</p>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="images/30-seconds-board-game-nairobi.webp" alt="Couples Games" loading="lazy" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-date">November 28, 2024</span>
+              <h2 class="blog-title">Best Games for Couples Date Night</h2>
+              <p class="blog-excerpt">Skip the movies — these games are perfect for an intimate and fun date night in. Strengthening your bond has never been more enjoyable!</p>
+              <p>Looking for a unique date night idea? Game nights are perfect for couples! They spark conversation, laughter, and friendly competition. Here's our guide to couples game nights:</p>
+              <h3>Top Date Night Games</h3>
+              <h4>Classic Board Games</h4>
+              <ul>
+                <li><strong>Chess:</strong> Connect intellectually and enjoy quiet competition</li>
+                <li><strong>Scrabble:</strong> Work together to build words (or play competitively!)</li>
+                <li><strong>Monopoly:</strong> For longer date nights (3-4 hours!)</li>
+              </ul>
+              <h4>Card Games</h4>
+              <ul>
+                <li><strong>Rummy:</strong> Easy to learn, great for conversation</li>
+                <li><strong>Poker:</strong> For competitive couples (with optional stakes!)</li>
+                <li><strong>Hearts:</strong> A fun trick-taking game for two</li>
+              </ul>
+              <h4>Couples-Specific Games</h4>
+              <ul>
+                <li><strong>Fuego:</strong> The relationship building card game</li>
+                <li><strong>52 Things to Do in Bed:</strong> Intimate conversation cards</li>
+                <li><strong>The Game of Things:</strong>Fun and silly questions</li>
+              </ul>
+              <h3>Creating the Perfect Vibe</h3>
+              <ul>
+                <li>Dim the lights and light some candles</li>
+                <li>Open a bottle of wine</li>
+                <li>Put on some soft music</li>
+                <li>No phones allowed!</li>
+                <li>Make the loser do a fun task!</li>
+              </ul>
+              <p>Whether you've been together 1 year or 50, game nights bring couples closer. Start your tradition today!</p>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="images/17-dart-board-nairobi.webp" alt="Darts" loading="lazy" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-date">November 20, 2024</span>
+              <h2 class="blog-title">How to Set Up Your Home Game Room</h2>
+              <p class="blog-excerpt">Ready to take your gaming to the next level? Here's how to create the perfect home game room for endless entertainment.</p>
+              <p>Having a dedicated game space transforms your gaming experience. Whether you're a casual player or serious enthusiast, here's how to set up the perfect game room:</p>
+              <h3>Essential Furniture</h3>
+              <ul>
+                <li><strong>Comfortable seating:</strong> Choose chairs that allow for long gaming sessions</li>
+                <li><strong>Game table:</strong> A large, sturdy table for board games and cards</li>
+                <li><strong>Storage:</strong> Cabinets or shelves for game organization</li>
+                <li><strong>Lighting:</strong> Good overhead lights and task lighting for reading cards</li>
+              </ul>
+              <h3>Must-Have Games for Every Collection</h3>
+              <ul>
+                <li>A chess set</li>
+                <li>A deck (or three!) of quality playing cards</li>
+                <li>Monopoly or similar family game</li>
+                <li>Scrabble</li>
+                <li>Darts board</li>
+                <li>Puzzle table for jigsaw puzzles</li>
+              </ul>
+              <h3>Atmosphere Tips</h3>
+              <ul>
+                <li>Paint walls in warm, inviting colors</li>
+                <li>Add framed game memorabilia</li>
+                <li>Create a "high score" wall</li>
+                <li>Keep snacks and drinks stocked</li>
+                <li>Add a mini-fridge for beverages</li>
+              </ul>
+              <h3>Organization Tips</h3>
+              <ul>
+                <li>Sort games by type (cards, boards, puzzles)</li>
+                <li>Keep rules in a central folder</li>
+                <li>Use clear containers for small pieces</li>
+                <li>Create a "new games" wishlist</li>
+              </ul>
+              <p>A well-set-up game room becomes the heart of your home entertainment. Start small and expand as your collection grows!</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       CONTACT PAGE
+  ══════════════════════════════════ -->
+  <div id="page-contact" class="page">
+    <div class="page-header collection-hero collection-hero-contact">
+      <div class="container">
+        <span class="hero-kicker">Talk to Majestic Games</span>
+        <h1 class="page-header-title">Contact Us</h1>
+        <p class="page-header-sub">Need help choosing a game, confirming stock, planning delivery, or picking a gift? Reach us before you buy and we will help match the right product to the people, age range, budget, and occasion.</p>
+        <div class="hero-points">
+          <span>WhatsApp recommendations</span>
+          <span>Nairobi delivery support</span>
+          <span>Store pickup guidance</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- LEFT COLUMN: Delivery Info -->
+          <div style="display:grid;gap:24px">
+            <!-- FREE DELIVERY BANNER -->
+            <div style="background:linear-gradient(135deg,#FF4D2E,#ff7043);border-radius:16px;padding:20px;color:white;display:flex;align-items:center;gap:16px;border:2px solid #111">
+              <span style="font-size:2rem">🎉</span>
+              <div>
+                <strong style="font-size:1.1rem">FREE Delivery on orders over KES 8,000!</strong>
+                <div style="font-size:0.8rem;opacity:0.9;margin-top:2px">Add enough items to your cart and qualify for complimentary delivery anywhere in Nairobi.</div>
+              </div>
+            </div>
+
+            <!-- DELIVERY OPTIONS -->
+            <div class="contact-info-card">
+              <h3 style="font-size:1.1rem;font-weight:700;color:#1e293b;margin-bottom:16px">📦 Delivery Options</h3>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+                <div style="display:flex;align-items:flex-start;gap:10px">
+                  <span style="font-size:1.3rem">🏪</span>
+                  <div>
+                    <div style="font-weight:600;font-size:0.85rem;color:#1e293b">Store Pickup — FREE</div>
+                    <div style="font-size:0.75rem;color:#64748b">Commerce House, Nairobi. Mon–Sat, 9AM–6PM.</div>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:flex-start;gap:10px">
+                  <span style="font-size:1.3rem">🚚</span>
+                  <div>
+                    <div style="font-weight:600;font-size:0.85rem;color:#1e293b">Same-Day Delivery</div>
+                    <div style="font-size:0.75rem;color:#64748b">For orders before 2PM.</div>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:flex-start;gap:10px">
+                  <span style="font-size:1.3rem">🚛</span>
+                  <div>
+                    <div style="font-weight:600;font-size:0.85rem;color:#1e293b">Next-Day</div>
+                    <div style="font-size:0.75rem;color:#64748b">After 2PM or outside CBD.</div>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:flex-start;gap:10px">
+                  <span style="font-size:1.3rem">🇰🇪</span>
+                  <div>
+                    <div style="font-weight:600;font-size:0.85rem;color:#1e293b">Countrywide</div>
+                    <div style="font-size:0.75rem;color:#64748b">All 47 counties covered. 2–4 days.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- DELIVERY ZONES -->
+            <div class="contact-info-card" style="background:linear-gradient(135deg,#f8fafc,#f1f5f9)">
+              <h3 style="font-size:1.1rem;font-weight:700;color:#1e293b;margin-bottom:16px">📍 Nairobi Delivery Zones</h3>
+              <div id="contact-delivery-zones-nairobi" style="display:grid;gap:12px"></div>
+            </div>
+
+            <div class="contact-info-card">
+              <h3 style="font-size:1.1rem;font-weight:700;color:#1e293b;margin-bottom:16px">🌍 Outside Nairobi</h3>
+              <div style="overflow-x:auto">
+                <table style="width:100%;border-collapse:collapse;font-size:0.8rem">
+                  <thead>
+                    <tr><th style="text-align:left;padding:8px;border-bottom:2px solid #e2e8f0">Region</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e2e8f0">Towns</th><th style="text-align:right;padding:8px;border-bottom:2px solid #e2e8f0">Fee</th><th style="text-align:right;padding:8px;border-bottom:2px solid #e2e8f0">Time</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9">Central</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">Thika, Kiambu, Limuru</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right;color:#e8521a;font-weight:600">KES 500</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right">1–2 Days</td></tr>
+                    <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9">Coast</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">Mombasa, Malindi, Kilifi</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right;color:#e8521a;font-weight:600">KES 700</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right">2–3 Days</td></tr>
+                    <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9">Western</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">Kisumu, Eldoret, Nakuru</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right;color:#e8521a;font-weight:600">KES 600</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right">2–3 Days</td></tr>
+                    <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9">Eastern</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">Meru, Embu, Machakos</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right;color:#e8521a;font-weight:600">KES 600</td><td style="padding:8px;border-bottom:1px solid #f1f5f9;text-align:right">2–3 Days</td></tr>
+                    <tr><td style="padding:8px;">Other</td><td style="padding:8px;">All other towns</td><td style="padding:8px;text-align:right;color:#e8521a;font-weight:600">KES 800</td><td style="padding:8px;text-align:right">3–4 Days</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Contact Info -->
+            <div style="display:grid;gap:24px">
+              <div class="contact-info-card" style="margin-bottom:16px">
+                <h3 class="contact-info-title">Get In Touch</h3>
+              <div class="contact-info-item">
+                <div class="contact-info-icon" style="background:#dcfce7">💬</div>
+                <div>
+                  <div class="contact-info-label">WhatsApp (Preferred)</div>
+                  <a href="https://wa.me/254710707973" target="_blank" rel="noopener noreferrer" class="contact-info-value" style="color:#16a34a">+254 710 707 973</a>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon" style="background:#dbeafe">📞</div>
+                <div>
+                  <div class="contact-info-label">Phone</div>
+                  <a href="tel:+254710707973" class="contact-info-value">+254 710 707 973</a>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon" style="background:#fef3c7">📍</div>
+                <div>
+                  <div class="contact-info-label">Location</div>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Commerce+House,+Moi+Avenue,+Nairobi" target="_blank" rel="noopener noreferrer" class="contact-info-value" style="color:#e8521a">Commerce House, Moi Avenue, Nairobi</a>
+                </div>
+              </div>
+<div class="contact-info-item">
+                <div class="contact-info-icon" style="background:#f3e8ff">🕐</div>
+                <div>
+                  <div class="contact-info-label">Business Hours</div>
+                  <div class="contact-info-value">Mon–Sat: 8am–8pm</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Follow Us - New Container -->
+            <div class="contact-info-card">
+              <h3 class="contact-info-title">Follow Us</h3>
+              <div style="display:flex;flex-direction:column;gap:12px">
+                <a href="https://www.instagram.com/majesticgamesworld" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#374151;font-weight:600;font-size:0.9rem">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2" style="filter:drop-shadow(0 0 4px #E1306C)"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> <span style="background:linear-gradient(45deg,#f09433,#e6689c,#dc2743,#cc2366,#bc1888);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:700">@majesticgamesworld</span>
+                </a>
+                <a href="https://tiktok.com/@majesticgamesworld" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#374151;font-weight:600;font-size:0.9rem">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#000000" style="filter:drop-shadow(0 0 4px #ff0050)"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg> <span style="color:#000000;font-weight:700;text-shadow:0 0 8px rgba(255,0,80,0.5)">@majesticgamesworld</span>
+                </a>
+                <a href="https://www.facebook.com/share/1859yTLwx3/" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#374151;font-weight:600;font-size:0.9rem">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2" style="filter:drop-shadow(0 0 6px #1877F2)"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h3v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg> <span style="color:#1877F2;font-weight:700;text-shadow:0 0 8px rgba(24,119,242,0.5)">Majestic Games World</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+            <!-- RIGHT COLUMN -->
+            <div style="display:grid;gap:24px">
+            </div>
+
+            <!-- Find Us Here (MAPS) -->
+            <div class="contact-info-card" style="margin-bottom:16px">
+              <h3 style="font-size:1rem;font-weight:700;color:#1e293b;margin-bottom:12px">🗺️ Find Us Here</h3>
+              <p style="font-size:0.8rem;color:#64748b;margin-bottom:10px">Commerce House, Moi Avenue, Nairobi</p>
+              <div style="border-radius:10px;overflow:hidden;height:300px;width:100%">
+                <iframe 
+                  src="https://maps.google.com/maps?q=Commerce+House+Moi+Avenue+Nairobi&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  width="100%" 
+                  height="100%" 
+                  style="border:0" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Commerce+House,+Moi+Avenue,+Nairobi" target="_blank" style="display:block;margin-top:8px;text-align:center;padding:6px;background:#f1f5f9;border-radius:6px;text-decoration:none;color:#64748b;font-size:0.75rem">Open in Google Maps ↗</a>
+            </div>
+
+            <!-- Separate Follow Us -->
+            <div class="contact-info-card">
+              <h3 class="contact-info-title">Follow Us</h3>
+              <div style="display:flex;flex-direction:column;gap:12px">
+                <a href="https://www.instagram.com/majesticgamesworld" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#374151;font-weight:600;font-size:0.9rem">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2" style="filter:drop-shadow(0 0 4px #E1306C)"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> <span style="background:linear-gradient(45deg,#f09433,#e6689c,#dc2743,#cc2366,#bc1888);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:700">@majesticgamesworld</span>
+                </a>
+                <a href="https://tiktok.com/@majesticgamesworld" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#374151;font-weight:600;font-size:0.9rem">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#000000" style="filter:drop-shadow(0 0 4px #ff0050)"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg> <span style="color:#000000;font-weight:700;text-shadow:0 0 8px rgba(255,0,80,0.5)">@majesticgamesworld</span>
+                </a>
+                <a href="https://www.facebook.com/share/1859yTLwx3/" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#374151;font-weight:600;font-size:0.9rem">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2" style="filter:drop-shadow(0 0 6px #1877F2)"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h3v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg> <span style="color:#1877F2;font-weight:700;text-shadow:0 0 8px rgba(24,119,242,0.5)">Majestic Games World</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Need Help CTA -->
+            <div class="contact-info-card" style="background:linear-gradient(135deg,#1a1f3a,#252b4a);color:white;text-align:center;padding:24px">
+              <h3 style="font-size:1rem;font-weight:700;color:white;margin-bottom:10px">Need Help With Your Order?</h3>
+              <p style="font-size:0.8rem;color:rgba(255,255,255,0.7);margin-bottom:16px">Our team is ready to assist with any delivery questions.</p>
+              <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+                <a href="https://wa.me/254710707973?text=Hi%20Majestic%20Games%20World!%20I'd%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:6px;padding:10px 16px;background:#25D366;border-radius:8px;text-decoration:none;color:white;font-weight:600;font-size:0.8rem;border:2px solid #111">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                  Chat
+                </a>
+                <a href="tel:+254710707973" style="padding:10px 16px;background:#FF4D2E;border-radius:8px;text-decoration:none;color:white;font-weight:600;font-size:0.8rem;border:2px solid #111">📞 Call</a>
+              </div>
+            </div>
+        </div>
+      </div>
+<!-- REMOVED -->
+    <!-- ══════════════════════════════════
+         404 PAGE
+    ══════════════════════════════════ -->
+  <div id="page-404" class="page">
+    <div class="empty-state" style="padding:80px 16px">
+      <div class="empty-state-icon">🎲</div>
+      <h3 class="empty-state-title">Page Not Found</h3>
+      <p class="empty-state-sub">Looks like this game piece got lost!</p>
+      <button class="btn-coral" onclick="navigate('home')">Back to Home</button>
+    </div>
+  </div>
+
+</main><!-- /main-content -->
+
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="site-footer"></footer>
+
+<!-- Scripts -->
+<script src="products.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
+
